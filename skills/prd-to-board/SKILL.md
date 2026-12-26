@@ -96,7 +96,8 @@ Share clickable `file:///` links to the HTML board, Markdown tables, and backing
 - **Before alignment meeting**: `/to-questionnaire` to turn top unresolved items into async questionnaires.
 - **Large foggy multi-session release**: `/wayfinder` to track open architectural decisions as a shared map.
 - **Ready to build (White-Box Dev Loop — one feature at a time, starting from `READY` #1)**:
-  1. Run `/grill-with-docs` on that single feature (require plain-language behavior & exception sign-off before coding; use `/wait-what` whenever technical wording gets unclear).
-  2. Run `/to-spec` → `/to-tickets` in the same session to lock testable slices.
-  3. Start a fresh context per ticket and run `/implement` (TDD + code review), then verify with the task's click-by-click acceptance checklist.
-  4. For `BLOCKED` tasks depending on firmware/hardware/APIs: build against a local Mock first using the agreed contract, then switch to real-device integration (verify transport with a standalone tool first → single-command check → disconnect/edge cases → bug reports with steps + raw payload logs + screenshots).
+  1. Run `/req-brief` on that single task first whenever you want a 5-step plain-language runtime script, two practical options, and a 30-second meeting script before aligning or coding.
+  2. Run `/grill-with-docs` on that single feature (require plain-language behavior & exception sign-off before coding; use `/wait-what` whenever technical wording gets unclear).
+  3. Run `/to-spec` → `/to-tickets` in the same session to lock testable slices.
+  4. Start a fresh context per ticket and run `/implement` (TDD + code review), then run `/dev-debrief` for a 5-sentence plain-language walkthrough, hands-on acceptance checklist, and 1-rule internalization takeaway.
+  5. For `BLOCKED` tasks depending on firmware/hardware/APIs: build against a local Mock first using the agreed contract, then switch to real-device integration (verify transport with a standalone tool first → single-command check → disconnect/edge cases → bug reports with steps + raw payload logs + screenshots).
